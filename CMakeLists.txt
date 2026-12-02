@@ -67,3 +67,4 @@ syntaxis_module(stochastic LIBRARIES syntaxis::induction syntaxis::derivation ca
 syntaxis_module(simplicial LIBRARIES syntaxis::graphs physis::computational_geometry calx::random)
 syntaxis_module(foams LIBRARIES morphe::topology morphe::combinatorics morphe::formal)
 syntaxis_module(typed_hrg LIBRARIES syntaxis::graphs calx::random)
+syntaxis_module(context_dpo LIBRARIES syntaxis::typed_hrg calx::random)
